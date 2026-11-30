@@ -1,0 +1,10 @@
+{
+  "id": "auto-view-rules",
+  "name": "Auto View Rules",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Automatically set note view mode (Reading View, Live Preview, Source Mode) using visual Bases-style filter rules and expressions.",
+  "author": "yemaolang",
+  "authorUrl": "https://github.com/yemaolang",
+  "isDesktopOnly": false
+}
